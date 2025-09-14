@@ -1,0 +1,2 @@
+E:/Tool/w64devkit/bin/ar.exe qc librtaudio.a CMakeFiles/rtaudio.dir/RtAudio.cpp.obj CMakeFiles/rtaudio.dir/rtaudio_c.cpp.obj
+E:/Tool/w64devkit/bin/ranlib.exe librtaudio.a

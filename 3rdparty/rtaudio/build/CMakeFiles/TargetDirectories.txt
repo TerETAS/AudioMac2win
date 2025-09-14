@@ -1,0 +1,8 @@
+F:/PersonalProjects/AudioMac2win/3rdparty/rtaudio/build/CMakeFiles/rtaudio.dir
+F:/PersonalProjects/AudioMac2win/3rdparty/rtaudio/build/CMakeFiles/uninstall.dir
+F:/PersonalProjects/AudioMac2win/3rdparty/rtaudio/build/CMakeFiles/edit_cache.dir
+F:/PersonalProjects/AudioMac2win/3rdparty/rtaudio/build/CMakeFiles/rebuild_cache.dir
+F:/PersonalProjects/AudioMac2win/3rdparty/rtaudio/build/CMakeFiles/list_install_components.dir
+F:/PersonalProjects/AudioMac2win/3rdparty/rtaudio/build/CMakeFiles/install.dir
+F:/PersonalProjects/AudioMac2win/3rdparty/rtaudio/build/CMakeFiles/install/local.dir
+F:/PersonalProjects/AudioMac2win/3rdparty/rtaudio/build/CMakeFiles/install/strip.dir
