@@ -27,7 +27,6 @@ std::mutex mtx;
 std::condition_variable cv;
 HANDLE sem = CreateSemaphore(NULL, 0, 10, NULL);
 
-// -------------------- UDP 接收线程 --------------------
 void udpReceiver(OpusDecoder* decoder) {
     WSADATA wsaData;
     WSAStartup(MAKEWORD(2, 2), &wsaData);
@@ -72,7 +71,6 @@ void udpReceiver(OpusDecoder* decoder) {
     }
 }
 
-// -------------------- WASAPI 播放线程 --------------------
 void wasapiPlay() {
     CoInitialize(nullptr);
 
@@ -152,7 +150,6 @@ void wasapiPlay() {
     CoUninitialize();
 }
 
-// -------------------- 主函数 --------------------
 int main() {
     int error;
     OpusDecoder* decoder = opus_decoder_create(SAMPLE_RATE, CHANNELS, &error);
